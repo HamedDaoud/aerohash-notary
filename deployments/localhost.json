@@ -1,0 +1,9 @@
+{
+  "network": "localhost",
+  "chainId": 31337,
+  "address": "0xDc64a140Aa3E981100a9becA4E685f962f0cF6C9",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "notarizationFeeWei": "100000000000000",
+  "deployTxHash": "0x11e076670cb713b206b924fd4b4592878c12a4048e70b61c242775ad8ca4e3e5",
+  "deployedAt": "2026-05-17T18:21:54.236Z"
+}
